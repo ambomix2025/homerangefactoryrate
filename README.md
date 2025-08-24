@@ -1,0 +1,2 @@
+# homerangefactoryrate
+HOME RANGE FACATORY RATE CHECKING
